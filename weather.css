@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+    text-align:center;
+}
+
+#weather-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.temp{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.emoji{
+    font-size:40px;
+}
+
+#loader{
+    font-size:20px;
+    margin-top:20px;
+}
